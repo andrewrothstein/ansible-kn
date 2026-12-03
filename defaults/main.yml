@@ -1,6 +1,6 @@
 ---
 # defaults file for kn
-kn_ver: 1.20.0
+kn_ver: 1.24.1
 kn_mirror: https://github.com/knative/client/releases/download
 kn_arch_map:
   aarch64: arm64
@@ -362,3 +362,115 @@ kn_checksums:
     linux-s390x: sha256:6b3e875f06e96240ba20cfd59b2b61b44c18a5b898a99aad6ec252fc79c5ee83
     # https://github.com/knative/client/releases/download/knative-v1.20.0/kn-windows-amd64
     windows-amd64: sha256:b0bd51af7f9cc6e4137f0d2e8c6ce73160fc5c0dc1c475cd43dcd35ec0a6f91f
+  # https://github.com/knative/client/releases/download/knative-v1.21.0/checksums.txt
+  '1.21.0':
+    # https://github.com/knative/client/releases/download/knative-v1.21.0/kn-darwin-amd64
+    darwin-amd64: sha256:d98720a4050f48380c32fa742cde4bf43bab4f411ec7f935735afbc8604ca18d
+    # https://github.com/knative/client/releases/download/knative-v1.21.0/kn-darwin-arm64
+    darwin-arm64: sha256:d51f8a9446366133fa57b8f4d2bb063b1b64f9ab7eb9a73ccf47114893129a52
+    # https://github.com/knative/client/releases/download/knative-v1.21.0/kn-linux-amd64
+    linux-amd64: sha256:eb09815d4926faed8d9450a1d50c9c839e535ccaf9c994f80e35584e93d9509a
+    # https://github.com/knative/client/releases/download/knative-v1.21.0/kn-linux-arm64
+    linux-arm64: sha256:f24427f716e2b3aa478d02d1c56334e4467e53454a7955e7a025d01438df86fa
+    # https://github.com/knative/client/releases/download/knative-v1.21.0/kn-linux-ppc64le
+    linux-ppc64le: sha256:8e0195ab06be343887e6c7df3ae5ee1cf95147d74f81119b8848da59b63269e3
+    # https://github.com/knative/client/releases/download/knative-v1.21.0/kn-linux-s390x
+    linux-s390x: sha256:b479706d6c92419bb6ba24e68f47cdf5f59747d132c8d4da99ab71c7304331cb
+    # https://github.com/knative/client/releases/download/knative-v1.21.0/kn-windows-amd64.exe
+    windows-amd64: sha256:5739db3ae80cee7745b5a051fe71c448fa5f5453304b8524a9531aaf38dfec88
+  # https://github.com/knative/client/releases/download/knative-v1.22.0/checksums.txt
+  '1.22.0':
+    # https://github.com/knative/client/releases/download/knative-v1.22.0/kn-darwin-amd64
+    darwin-amd64: sha256:87f0c7cb789b42931e87484defc29cad2feac5dd1ae3b587921059d4fbf1cb6e
+    # https://github.com/knative/client/releases/download/knative-v1.22.0/kn-darwin-arm64
+    darwin-arm64: sha256:15036c4bb1d4a6b7c925f0cb1a3e1bed9b296504b023987d91f7b997a849eebf
+    # https://github.com/knative/client/releases/download/knative-v1.22.0/kn-linux-amd64
+    linux-amd64: sha256:b01ed7b430a0346401bfbc939b72262a61d411c33aaf72f99858028ccc787bb9
+    # https://github.com/knative/client/releases/download/knative-v1.22.0/kn-linux-arm64
+    linux-arm64: sha256:3b2b50218aad812b04602e4f4e6344da3e779d6a1a0b2d8e19b77a7a4a3f7eb1
+    # https://github.com/knative/client/releases/download/knative-v1.22.0/kn-linux-ppc64le
+    linux-ppc64le: sha256:d6032f5a02b65c5715706d03cdeedc722079b8fbf984ff03dd86f538e47c943f
+    # https://github.com/knative/client/releases/download/knative-v1.22.0/kn-linux-s390x
+    linux-s390x: sha256:8ff1e172ac177bf64d1ee839a1c66b6fe1a8f9cea22e173b01430f97c535ff7c
+    # https://github.com/knative/client/releases/download/knative-v1.22.0/kn-windows-amd64.exe
+    windows-amd64: sha256:a1bd8902bd8c61d469fb19d948211c4a794ecf6a7c1a5601a34cef5211b29c39
+  # https://github.com/knative/client/releases/download/knative-v1.22.1/checksums.txt
+  '1.22.1':
+    # https://github.com/knative/client/releases/download/knative-v1.22.1/kn-darwin-amd64
+    darwin-amd64: sha256:7e2345d9f4234d55152c43ee0377f323ba9092ce027d1dbf8a05e57f45aec941
+    # https://github.com/knative/client/releases/download/knative-v1.22.1/kn-darwin-arm64
+    darwin-arm64: sha256:3ec5e080dc7e41cb25399e1e5ba713c78fb87354c3df1ce0aed3805a4a362633
+    # https://github.com/knative/client/releases/download/knative-v1.22.1/kn-linux-amd64
+    linux-amd64: sha256:2b9ee63cdefbc33278bff0c8bdc8510912393059d4cd689704f2c8905f1974ad
+    # https://github.com/knative/client/releases/download/knative-v1.22.1/kn-linux-arm64
+    linux-arm64: sha256:52e09a3fff8f02496b14404cadb3919e34f205874276cde5bf09fcf9529008ce
+    # https://github.com/knative/client/releases/download/knative-v1.22.1/kn-linux-ppc64le
+    linux-ppc64le: sha256:4b0076204520597fd63e4acf5e3a24f2fdf4e24fc49b3ad4439aafa73e496c79
+    # https://github.com/knative/client/releases/download/knative-v1.22.1/kn-linux-s390x
+    linux-s390x: sha256:4480213246647617097334b051803961997b9ff5d0409c3953d1ab9063999cdb
+    # https://github.com/knative/client/releases/download/knative-v1.22.1/kn-windows-amd64.exe
+    windows-amd64: sha256:1f68b761061b55ced5a00e8f2110c63797f25ff2d61de4ef408dcd4e7183a4ce
+  # https://github.com/knative/client/releases/download/knative-v1.23.0/checksums.txt
+  '1.23.0':
+    # https://github.com/knative/client/releases/download/knative-v1.23.0/kn-darwin-amd64
+    darwin-amd64: sha256:10b07f5e94f28a774dd6eebfca8a974d6a9166d3bdc7fd77058bab8cb06b80a7
+    # https://github.com/knative/client/releases/download/knative-v1.23.0/kn-darwin-arm64
+    darwin-arm64: sha256:d24679ebbd9d8ac472d3b18922df192573a72e06aac96784ae5b661478f24789
+    # https://github.com/knative/client/releases/download/knative-v1.23.0/kn-linux-amd64
+    linux-amd64: sha256:852a3229e3e36e69a7f006da882f7841138fc39047051589841f24336d8f37b2
+    # https://github.com/knative/client/releases/download/knative-v1.23.0/kn-linux-arm64
+    linux-arm64: sha256:bc4006ffa297e1769d91add96f1cdad512b43090c21a3f5c2bef17180fcf9ee1
+    # https://github.com/knative/client/releases/download/knative-v1.23.0/kn-linux-ppc64le
+    linux-ppc64le: sha256:113f3fd2ae20be5e1c37f1e56a86dd4c1c11d50a8a77c1ad658a4a1ef638b813
+    # https://github.com/knative/client/releases/download/knative-v1.23.0/kn-linux-s390x
+    linux-s390x: sha256:b08556fce66863a2ec1f4ab2eb7b9314fae5585a392403a9a90b5c5668cb04e4
+    # https://github.com/knative/client/releases/download/knative-v1.23.0/kn-windows-amd64.exe
+    windows-amd64: sha256:db0771f3ad0d37b35b1daa88b4cf4f700b3bad79836f39aa093e44ab88be9622
+  # https://github.com/knative/client/releases/download/knative-v1.23.1/checksums.txt
+  '1.23.1':
+    # https://github.com/knative/client/releases/download/knative-v1.23.1/kn-darwin-amd64
+    darwin-amd64: sha256:76ea68806902fd176c59b1c138edcf6fc923918d620cdf09a45a213b93fa46a0
+    # https://github.com/knative/client/releases/download/knative-v1.23.1/kn-darwin-arm64
+    darwin-arm64: sha256:6f8fe7f875375d061f4bc3773b079b30e65263c06af40dad8dd1ccb9c5de44fa
+    # https://github.com/knative/client/releases/download/knative-v1.23.1/kn-linux-amd64
+    linux-amd64: sha256:ab7b8853b56ba4a9235ceabc0c69a4e06c76e7c13c36e9dfd4d9fe844042181d
+    # https://github.com/knative/client/releases/download/knative-v1.23.1/kn-linux-arm64
+    linux-arm64: sha256:af9778d0f824a5ae37cfaf05b3b746886cccb319bd7023b7d72a52a07436a9dd
+    # https://github.com/knative/client/releases/download/knative-v1.23.1/kn-linux-ppc64le
+    linux-ppc64le: sha256:93dd5ea262bdc335cae171acf8523952243f71b8c08068e213d0ddd667061f20
+    # https://github.com/knative/client/releases/download/knative-v1.23.1/kn-linux-s390x
+    linux-s390x: sha256:92499d2d2e28a6c79b2c416e628c1e04d9826469bcdecf4e26bd843ee6aab637
+    # https://github.com/knative/client/releases/download/knative-v1.23.1/kn-windows-amd64.exe
+    windows-amd64: sha256:3321dfc50a6284f0459c4efe6822a9d03102642819c7f2d3e666688df980a385
+  # https://github.com/knative/client/releases/download/knative-v1.24.0/checksums.txt
+  '1.24.0':
+    # https://github.com/knative/client/releases/download/knative-v1.24.0/kn-darwin-amd64
+    darwin-amd64: sha256:b4d4b9ed1374a4052162e701593d3e6a7a3f75d515dcbd678fcfdebb58683f42
+    # https://github.com/knative/client/releases/download/knative-v1.24.0/kn-darwin-arm64
+    darwin-arm64: sha256:2d1d24f247d2a9c5116337e8002921db38f33f28765ce0a2ff37fdce16df63c0
+    # https://github.com/knative/client/releases/download/knative-v1.24.0/kn-linux-amd64
+    linux-amd64: sha256:7a69805deda57ff45e3f48aac5d1b0f0b258bc3a85ec2d033770a6e3d38af777
+    # https://github.com/knative/client/releases/download/knative-v1.24.0/kn-linux-arm64
+    linux-arm64: sha256:b71ac9498ac6035bd859c5b1f49c92721c8f087cb6cf38eb10e7c19c43a90719
+    # https://github.com/knative/client/releases/download/knative-v1.24.0/kn-linux-ppc64le
+    linux-ppc64le: sha256:96d7207df36cf9b6b073e05d83e681476ef4a5042b22b8c2b275352581ea3381
+    # https://github.com/knative/client/releases/download/knative-v1.24.0/kn-linux-s390x
+    linux-s390x: sha256:9175e8969ae7d4bdacd8044fd6d75be1df047bcac33a0e587717429861d64b82
+    # https://github.com/knative/client/releases/download/knative-v1.24.0/kn-windows-amd64.exe
+    windows-amd64: sha256:9dcaeec0a5c03e24594f144fb4925304c553f0da7cef93ad5a2f3b6ac20f0109
+  # https://github.com/knative/client/releases/download/knative-v1.24.1/checksums.txt
+  '1.24.1':
+    # https://github.com/knative/client/releases/download/knative-v1.24.1/kn-darwin-amd64
+    darwin-amd64: sha256:8be276f9aa820d45efff2e3117f0b95e301975fdfe387a22d0b8057788d7e315
+    # https://github.com/knative/client/releases/download/knative-v1.24.1/kn-darwin-arm64
+    darwin-arm64: sha256:f6dc7e901e0fed783670170b2ce90106e3e7fc5d31ce43ba5ea713ef2e0ab6a3
+    # https://github.com/knative/client/releases/download/knative-v1.24.1/kn-linux-amd64
+    linux-amd64: sha256:aa8e220c14cf9b8665cf1e51f9e61693609024da7f30b53614492fc08a0ed750
+    # https://github.com/knative/client/releases/download/knative-v1.24.1/kn-linux-arm64
+    linux-arm64: sha256:838ce120f18d7bc7254902ed50d558d1150660a738736588a2c40ab8adcad58f
+    # https://github.com/knative/client/releases/download/knative-v1.24.1/kn-linux-ppc64le
+    linux-ppc64le: sha256:9816b9a5c978685b98e60ce53117f7be4e183e6d016f613e9fb203161b24eb5c
+    # https://github.com/knative/client/releases/download/knative-v1.24.1/kn-linux-s390x
+    linux-s390x: sha256:0bed8b197a0708adc898c3ecb8b52475554eb9047bf95d0dcbaf4a35d7468210
+    # https://github.com/knative/client/releases/download/knative-v1.24.1/kn-windows-amd64.exe
+    windows-amd64: sha256:a3146e4112ecffc908c641c9fc5b2199eaceaa2cfc571e9032a7a7270e57769c
